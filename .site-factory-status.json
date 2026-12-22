@@ -1,0 +1,298 @@
+{
+  "folderName": "meilleur-batterie-lithium-camping-car",
+  "domain": "meilleur-batterie-lithium-camping-car.fr",
+  "siteName": "Lithium Camping-Car Lab",
+  "amazonTag": "amazonwp0b-21",
+  "status": "in_progress",
+  "startedAt": "2026-12-22T13:04:04.109Z",
+  "lastUpdated": "2026-12-22T13:31:02.823Z",
+  "totalProducts": 25,
+  "completedCount": 25,
+  "products": [
+    {
+      "asin": "B0DKFSFLM5",
+      "title": "ECO-WORTHY EnergyTrek 12V 314Ah (Bluetooth, Écran)",
+      "titre_h1": "Avis ECO-WORTHY EnergyTrek 12V 314Ah (Bluetooth, Écran)",
+      "slug": "eco-worthy-energytrek-12v-314ah-ecran",
+      "categories": [
+        "batteries-lithium-300ah-et-plus",
+        "batteries-lithium-eco-worthy"
+      ],
+      "status": "completed",
+      "words": 2496
+    },
+    {
+      "asin": "B0G4BV5T6C",
+      "title": "Mjbsan LiFePO4 12V 140Ah H190 (Bluetooth)",
+      "titre_h1": "Avis Mjbsan LiFePO4 12V 140Ah H190 (Bluetooth)",
+      "slug": "mjbsan-lifepo4-12v-140ah-h190",
+      "categories": [
+        "batteries-lithium-150ah",
+        "batteries-lithium-sous-siege"
+      ],
+      "status": "completed",
+      "words": 2564
+    },
+    {
+      "asin": "B0GTTYYPYN",
+      "title": "ECO-WORTHY EnergyTrek 12V 314Ah (Bluetooth)",
+      "titre_h1": "Avis ECO-WORTHY EnergyTrek 12V 314Ah (Bluetooth)",
+      "slug": "eco-worthy-energytrek-12v-314ah",
+      "categories": [
+        "batteries-lithium-300ah-et-plus",
+        "batteries-lithium-eco-worthy"
+      ],
+      "status": "completed",
+      "words": 2244
+    },
+    {
+      "asin": "B0HC32VW87",
+      "title": "X svpvolt Batterie LiFePO4 12V 100Ah G24 (Bluetooth, JBD-BMS)",
+      "titre_h1": "Avis X svpvolt Batterie LiFePO4 12V 100Ah G24 (Bluetooth, JBD-BMS)",
+      "slug": "batterie-lifepo4-12v-100ah-g24-bluetooth",
+      "categories": [
+        "batteries-lithium-100ah"
+      ],
+      "status": "completed",
+      "words": 2339
+    },
+    {
+      "asin": "B0F5HFMCXT",
+      "title": "DCHOUSE LiFePO4 12V 150Ah (Bluetooth, Indicateur SOC)",
+      "titre_h1": "Avis DCHOUSE LiFePO4 12V 150Ah (Bluetooth, Indicateur SOC)",
+      "slug": "dchouse-lifepo4-12v-150ah-bluetooth",
+      "categories": [
+        "batteries-lithium-150ah"
+      ],
+      "status": "completed",
+      "words": 2533
+    },
+    {
+      "asin": "B0DR1D34GX",
+      "title": "Power Queen LiFePO4 12V 140Ah H190 (Bluetooth)",
+      "titre_h1": "Avis Power Queen LiFePO4 12V 140Ah H190 (Bluetooth)",
+      "slug": "power-queen-12v-140ah-h190",
+      "categories": [
+        "batteries-lithium-150ah",
+        "batteries-lithium-sous-siege"
+      ],
+      "status": "completed",
+      "words": 2416
+    },
+    {
+      "asin": "B0GTYND39W",
+      "title": "PUPVWMHB Batterie LiFePO4 12V 300Ah Compacte (Bluetooth, BMS 200A)",
+      "titre_h1": "Avis PUPVWMHB Batterie LiFePO4 12V 300Ah Compacte (Bluetooth, BMS 200A)",
+      "slug": "batterie-lifepo4-12v-300ah-compacte-bluetooth",
+      "categories": [
+        "batteries-lithium-300ah-et-plus"
+      ],
+      "status": "completed",
+      "words": 2324
+    },
+    {
+      "asin": "B0G2M2FQ5K",
+      "title": "Dyness LiFePO4 12V 200Ah (BMS 200A)",
+      "titre_h1": "Avis Dyness LiFePO4 12V 200Ah (BMS 200A)",
+      "slug": "dyness-lifepo4-12v-200ah",
+      "categories": [
+        "batteries-lithium-200ah"
+      ],
+      "status": "completed",
+      "words": 2064
+    },
+    {
+      "asin": "B0GCCN5R8V",
+      "title": "LiTime LiFePO4 12V 320Ah (Bluetooth)",
+      "titre_h1": "Avis LiTime LiFePO4 12V 320Ah (Bluetooth)",
+      "slug": "litime-lifepo4-12v-320ah-bluetooth",
+      "categories": [
+        "batteries-lithium-300ah-et-plus"
+      ],
+      "status": "completed",
+      "words": 2478
+    },
+    {
+      "asin": "B09FT115W2",
+      "title": "Power Queen LiFePO4 12V 300Ah (BMS 200A)",
+      "titre_h1": "Avis Power Queen LiFePO4 12V 300Ah (BMS 200A)",
+      "slug": "power-queen-12v-300ah",
+      "categories": [
+        "batteries-lithium-300ah-et-plus"
+      ],
+      "status": "completed",
+      "words": 2217
+    },
+    {
+      "asin": "B0F1TPRNVT",
+      "title": "Rvpozwer Batterie LiFePO4 12V 300Ah (BMS 200A, 3840 Wh)",
+      "titre_h1": "Avis Rvpozwer Batterie LiFePO4 12V 300Ah (BMS 200A, 3840 Wh)",
+      "slug": "batterie-lifepo4-12v-300ah-bms-200a",
+      "categories": [
+        "batteries-lithium-300ah-et-plus"
+      ],
+      "status": "completed",
+      "words": 2472
+    },
+    {
+      "asin": "B0GF7YXSSF",
+      "title": "Bluetooth Batterie LiFePO4 12V 314Ah (, BMS 200A)",
+      "titre_h1": "Avis Bluetooth Batterie LiFePO4 12V 314Ah (, BMS 200A)",
+      "slug": "batterie-lifepo4-12v-314ah-bluetooth",
+      "categories": [
+        "batteries-lithium-300ah-et-plus"
+      ],
+      "status": "completed",
+      "words": 2596
+    },
+    {
+      "asin": "B0H2LBZBRP",
+      "title": "PUPVWMHB Batterie LiFePO4 12V 140Ah Bluetooth (BMS 150A)",
+      "titre_h1": "Avis PUPVWMHB Batterie LiFePO4 12V 140Ah Bluetooth (BMS 150A)",
+      "slug": "batterie-lifepo4-12v-140ah-bluetooth-bms-150a",
+      "categories": [
+        "batteries-lithium-150ah"
+      ],
+      "status": "completed",
+      "words": 2526
+    },
+    {
+      "asin": "B0GSZYQLBH",
+      "title": "RVLithTime Batterie LiFePO4 12V 300Ah (BMS 200A, 3840Wh)",
+      "titre_h1": "Avis RVLithTime Batterie LiFePO4 12V 300Ah (BMS 200A, 3840Wh)",
+      "slug": "batterie-lifepo4-12v-300ah-bms-200a",
+      "categories": [
+        "batteries-lithium-300ah-et-plus"
+      ],
+      "status": "pending",
+      "words": 0
+    },
+    {
+      "asin": "B0F6B962JR",
+      "title": "ECO-WORTHY 12V 100Ah Bluetooth + Chargeur 20A",
+      "titre_h1": "Avis ECO-WORTHY 12V 100Ah Bluetooth + Chargeur 20A",
+      "slug": "eco-worthy-12v-100ah-bluetooth-chargeur-20a",
+      "categories": [
+        "batteries-lithium-100ah",
+        "batteries-lithium-eco-worthy"
+      ],
+      "status": "completed",
+      "words": 2271
+    },
+    {
+      "asin": "B0GFMW6ZZS",
+      "title": "Redodo 12V 320Ah W190 Bluetooth (BMS 200A)",
+      "titre_h1": "Avis Redodo 12V 320Ah W190 Bluetooth (BMS 200A)",
+      "slug": "redodo-12v-320ah-w190-bluetooth",
+      "categories": [
+        "batteries-lithium-300ah-et-plus"
+      ],
+      "status": "completed",
+      "words": 2734
+    },
+    {
+      "asin": "B0D5GQX52F",
+      "title": "ECO-WORTHY 12V 100Ah Bluetooth Basse Température",
+      "titre_h1": "Avis ECO-WORTHY 12V 100Ah Bluetooth Basse Température",
+      "slug": "eco-worthy-12v-100ah-bluetooth-basse-temperature",
+      "categories": [
+        "batteries-lithium-100ah",
+        "batteries-lithium-eco-worthy"
+      ],
+      "status": "completed",
+      "words": 2517
+    },
+    {
+      "asin": "B0DB7VBZ7J",
+      "title": "ECO-WORTHY 12V 280Ah Bluetooth (3584Wh)",
+      "titre_h1": "Avis ECO-WORTHY 12V 280Ah Bluetooth (3584Wh)",
+      "slug": "eco-worthy-12v-280ah-bluetooth-3584wh",
+      "categories": [
+        "batteries-lithium-eco-worthy",
+        "batteries-lithium-300ah-et-plus"
+      ],
+      "status": "completed",
+      "words": 2643
+    },
+    {
+      "asin": "B0GYX1VRD9",
+      "title": "CyperOcean Batterie LiFePO4 12V 314Ah (BMS 200A, 4019Wh)",
+      "titre_h1": "Avis CyperOcean Batterie LiFePO4 12V 314Ah (BMS 200A, 4019Wh)",
+      "slug": "batterie-lifepo4-12v-314ah-bms-200a",
+      "categories": [
+        "batteries-lithium-300ah-et-plus"
+      ],
+      "status": "completed",
+      "words": 2125
+    },
+    {
+      "asin": "B0G1YK4RP9",
+      "title": "Dyness 12V 100Ah Bluetooth (BMS 100A)",
+      "titre_h1": "Avis Dyness 12V 100Ah Bluetooth (BMS 100A)",
+      "slug": "dyness-12v-100ah-bluetooth",
+      "categories": [
+        "batteries-lithium-100ah"
+      ],
+      "status": "completed",
+      "words": 2318
+    },
+    {
+      "asin": "B0FJW2J79J",
+      "title": "Dyness 12V 200Ah LiFePO4 (BMS 200A, Basse Temp.)",
+      "titre_h1": "Avis Dyness 12V 200Ah LiFePO4 (BMS 200A, Basse Temp.)",
+      "slug": "dyness-12v-200ah-bms-200a",
+      "categories": [
+        "batteries-lithium-200ah"
+      ],
+      "status": "completed",
+      "words": 2414
+    },
+    {
+      "asin": "B0F1TMQX1G",
+      "title": "Rvpozwer Batterie LiFePO4 12V 200Ah (BMS 200A, 2560Wh)",
+      "titre_h1": "Avis Rvpozwer Batterie LiFePO4 12V 200Ah (BMS 200A, 2560Wh)",
+      "slug": "batterie-lifepo4-12v-200ah-bms-200a",
+      "categories": [
+        "batteries-lithium-200ah"
+      ],
+      "status": "completed",
+      "words": 2051
+    },
+    {
+      "asin": "B0DF71H3TC",
+      "title": "ECO-WORTHY 12V 280Ah Bluetooth LiFePO4",
+      "titre_h1": "Avis ECO-WORTHY 12V 280Ah Bluetooth LiFePO4",
+      "slug": "eco-worthy-12v-280ah-bluetooth-lifepo4",
+      "categories": [
+        "batteries-lithium-eco-worthy",
+        "batteries-lithium-300ah-et-plus"
+      ],
+      "status": "completed",
+      "words": 2315
+    },
+    {
+      "asin": "B0DPG5M2JR",
+      "title": "LiTime 12V 140Ah H190 Bluetooth (BMS 150A)",
+      "titre_h1": "Avis LiTime 12V 140Ah H190 Bluetooth (BMS 150A)",
+      "slug": "litime-12v-140ah-h190-bluetooth",
+      "categories": [
+        "batteries-lithium-150ah",
+        "batteries-lithium-sous-siege",
+        "batteries-lithium-sans-modification"
+      ],
+      "status": "completed",
+      "words": 2270
+    },
+    {
+      "asin": "B0GTYLQDSJ",
+      "title": "PUPVWMHB Batterie LiFePO4 12V 330Ah Bluetooth (BMS 200A)",
+      "titre_h1": "Avis PUPVWMHB Batterie LiFePO4 12V 330Ah Bluetooth (BMS 200A)",
+      "slug": "batterie-lifepo4-12v-330ah-bluetooth",
+      "categories": [
+        "batteries-lithium-300ah-et-plus"
+      ],
+      "status": "completed",
+      "words": 2401
+    }
+  ]
+}
