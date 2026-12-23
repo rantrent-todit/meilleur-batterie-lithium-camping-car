@@ -3,7 +3,7 @@
   "domain": "meilleur-batterie-lithium-camping-car.fr",
   "siteName": "Lithium Camping-Car Lab",
   "amazonTag": "amazonwp0b-21",
-  "status": "in_progress",
+  "status": "completed",
   "startedAt": "2026-12-22T13:04:04.109Z",
   "lastUpdated": "2026-12-22T13:31:02.823Z",
   "totalProducts": 25,
@@ -294,5 +294,20 @@
       "status": "completed",
       "words": 2401
     }
-  ]
+  ],
+  "completedAt": "2026-12-22T13:38:02.505Z",
+  "git": {
+    "success": true,
+    "createdNewCommit": true,
+    "nothingToCommit": false,
+    "alreadyUpToDate": false,
+    "commitSha": "90abef7cde9ed4c0e4c4602befeb795c12379cc6",
+    "commitShortSha": "90abef7",
+    "commitMessage": "feat(site): initialisation du site Lithium Camping-Car Lab (25 fiches, 12 comparatifs)",
+    "commitUrl": "https://github.com/rantrent-todit/meilleur-batterie-lithium-camping-car/commit/90abef7cde9ed4c0e4c4602befeb795c12379cc6",
+    "repoUrl": "https://github.com/rantrent-todit/meilleur-batterie-lithium-camping-car",
+    "repoName": "rantrent-todit/meilleur-batterie-lithium-camping-car",
+    "isVerifiedOnRemote": true,
+    "filesChangedCount": 12
+  }
 }
